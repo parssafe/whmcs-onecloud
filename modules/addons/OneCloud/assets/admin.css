@@ -1,0 +1,53 @@
+.oc-panel.oc-admin .oc-header { padding: 16px 20px; flex-wrap: wrap; }
+.oc-panel.oc-admin .oc-release { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--oc-muted, #536476); }
+.oc-panel.oc-admin .oc-release a { color: #1667a8; font-size: 14px; font-weight: 600; }
+.oc-panel.oc-admin .oc-header h2 { font-size: 19px; }
+.oc-panel.oc-admin .oc-admin-primary { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 0; padding: 0 12px; margin: 0; background: #fff; }
+.oc-panel.oc-admin .oc-admin-primary a { justify-content: center; padding: 14px 8px; border: 0; border-bottom: 3px solid transparent; border-radius: 0; font-size: 13px; min-width: 0; white-space: normal; text-align: center; box-shadow: none; }
+.oc-panel.oc-admin .oc-admin-primary a[aria-current] { border-bottom-color: #087c86; background: #f0f8f8; color: #066972; }
+.oc-panel.oc-admin .oc-admin-secondary { margin: 0; padding: 6px 16px; flex-wrap: wrap; background: #f7f8fa; border-top: 0; gap: 2px 8px; }
+.oc-panel.oc-admin .oc-admin-secondary a { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; box-shadow: none; padding: 9px 4px; }
+.oc-panel.oc-admin .oc-admin-secondary a[aria-current] { border-bottom-color: var(--oc-accent); }
+.oc-panel.oc-admin .oc-admin-body { padding-top: 24px; min-height: 360px; }
+.oc-panel.oc-admin .oc-section-heading h3 { margin: 0; padding: 0; border: 0; font-size: 18px; }
+.oc-panel.oc-admin .oc-section-heading { margin-bottom: 20px; }
+.oc-panel.oc-admin .oc-management-section { padding: 0; border: 0; }
+.oc-panel.oc-admin .oc-management-section > form { margin-top: 0; }
+.oc-panel.oc-admin form { border: 0; padding-bottom: 0; }
+.oc-panel.oc-admin .oc-management-section fieldset { padding: 10px 0 18px; }
+.oc-panel.oc-admin .oc-inline-editor { border-block: 1px solid var(--oc-line); margin: 20px 0; padding: 20px 0; }
+.oc-panel.oc-admin .oc-inline-editor h3 { font-size: 15px; }
+.oc-panel.oc-admin .oc-catalog-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; justify-content: space-between; margin-bottom: 16px; }
+.oc-panel.oc-admin .oc-catalog-toolbar form { margin: 0; }
+.oc-panel.oc-admin .oc-advanced { margin-top: 24px; }
+.oc-panel.oc-admin .oc-job-result { border-bottom: 1px solid var(--oc-line); padding: 10px 0; }
+.oc-panel.oc-admin .oc-job-result summary { font-weight: 500; }
+.oc-panel.oc-admin .oc-job-result[data-pending="true"] summary { color: #91620a; }
+.oc-panel.oc-admin .oc-job-result > div { padding: 8px 0 0 18px; color: var(--oc-muted); }
+.oc-panel.oc-admin .oc-check { align-items: center; }
+.oc-panel.oc-admin .oc-feature-grid { grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap: 6px 12px; }
+.oc-panel.oc-admin .oc-feature-grid .oc-check { margin: 0; min-height: 32px; }
+.oc-panel.oc-admin td .oc-row-actions { display: flex; align-items: center; gap: 6px; }
+.oc-panel.oc-admin .oc-row-actions > a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; color: #4e6378; }
+.oc-panel.oc-admin .oc-row-actions > a:hover { background: #edf4f5; }
+.oc-panel.oc-admin .oc-inline-editor [hidden], .oc-panel.oc-admin [hidden] { display: none !important; }
+@media(max-width:640px) {
+    .oc-panel.oc-admin .oc-header { padding: 14px 12px; }
+    .oc-panel.oc-admin .oc-header h2 { font-size: 17px; }
+    .oc-panel.oc-admin .oc-admin-primary { grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0; }
+    .oc-panel.oc-admin .oc-admin-primary a { min-height: 54px; padding: 10px 5px; font-size: 12px; gap: 5px; }
+    .oc-panel.oc-admin .oc-admin-secondary { padding: 4px 10px; gap: 0 10px; }
+    .oc-panel.oc-admin .oc-admin-secondary a { font-size: 12px; }
+    .oc-panel.oc-admin .oc-admin-body { padding-top: 18px; }
+    .oc-panel.oc-admin .oc-section-heading h3 { font-size: 17px; }
+}
+.oc-admin [data-os-policy] { display:block; min-width:0; margin:16px 0; }
+.oc-admin [data-os-policy] > label { display:flex; flex-direction:row; align-items:center; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.oc-admin [data-os-policy] select { width:100%; max-width:440px; min-width:0; }
+.oc-admin [data-os-policy] input[type=checkbox] { width:16px; height:16px; min-height:0; flex:0 0 16px; margin:0; }
+.oc-admin [data-os-policy] table { width:100%; min-width:0; table-layout:fixed; }
+.oc-admin [data-os-policy] :is(th,td) { padding:8px; white-space:normal; overflow-wrap:anywhere; }
+.oc-admin [data-os-policy] :is(th,td):first-child { width:62px; }
+.oc-admin [data-os-policy] :is(th,td):nth-child(2) { width:44%; }
+.oc-admin [data-os-policy] td { white-space:normal; overflow-wrap:anywhere; }
+.oc-admin [data-os-policy] input:disabled { opacity:.45; }

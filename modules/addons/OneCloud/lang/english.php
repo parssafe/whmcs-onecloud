@@ -1,0 +1,44 @@
+<?php
+if(!defined("WHMCS")) {
+    exit("This file cannot be accessed directly");
+}
+$_ADDONLANG["home"] = "Home";
+$_ADDONLANG["Action"] = "Action";
+$_ADDONLANG["Yes"] = "Yes";
+$_ADDONLANG["No"] = "No";
+$_ADDONLANG["date"] = "Date";
+$_ADDONLANG["type"] = "Type";
+$_ADDONLANG["Close"] = "Close";
+$_ADDONLANG["sender"] = "Sender";
+$_ADDONLANG["sent_date"] = "Sent Date";
+$_ADDONLANG["service"] = "Service";
+$_ADDONLANG["Confirm"] = "Confirm";
+$_ADDONLANG["Cancel"] = "Cancel";
+$_ADDONLANG["status"] = "Status";
+$_ADDONLANG["Action"] = "Action";
+$_ADDONLANG["Submits"] = "Submit";
+$_ADDONLANG["ViewReply"] = "View & Reply";
+$_ADDONLANG["location"] = "Location";
+$_ADDONLANG["BillingCycle"] = "Billing Cycle";
+$_ADDONLANG["NextDueDate"] = "Next Due Date";
+$_ADDONLANG["lic"] = "Module Information";
+$_ADDONLANG["Warning"] = "Warning";
+$_ADDONLANG["Success"] = "Success";
+$_ADDONLANG["description"] = "Description";
+$_ADDONLANG["Resolution"] = "Resolution";
+$_ADDONLANG["ip_address"] = "IP Address";
+$_ADDONLANG["server_name"] = "Server Name";
+$_ADDONLANG["created"] = "Created";
+$_ADDONLANG["CPU"] = "CPU";
+$_ADDONLANG["Storage"] = "Storage";
+$_ADDONLANG["Abuse_Reply"] = "Abuse Reply";
+$_ADDONLANG["Memory"] = "Memory";
+$_ADDONLANG["Status"] = "Status";
+$_ADDONLANG["Location"] = "Location";
+$_ADDONLANG["userto"] = "Assigned To";
+$_ADDONLANG["ImpWarningMsG"] = "is already exist.";
+$_ADDONLANG["ServerExist"] = "Server with Hostname";
+$_ADDONLANG["ImpSuccessMSG"] = "successfully imported as WHMCS Server.";
+$_ADDONLANG["AddProduct"] = "Add Products into WHMCS";
+$_ADDONLANG["AddConfOpts"] = "Add Configurable Options";
+$_ADDONLANG["ActionComplete"] = "Action completed successfully";

@@ -1,0 +1,30 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-servers",
+  "name": "OneCloud",
+  "license": "open-source",
+  "category": "provisioning",
+  "description": {
+    "name": "OneProvider VM",
+    "tagline": "OneCloud (OneProvider VM) Automation",
+    "short": "OneCloud (OneProvider VM) module bridges WHMCS with the OneProvider OneCloud API.",
+    "long": "Provision and manage OneProvider OneCloud instances from WHMCS. Interface designed by Mahdi Sedighi."
+  },
+  "logo": {
+    "filename": "logo.png"
+  },
+  "support": {
+    "homepage": "https://parssafe.com/",
+    "support_url": ""
+  },
+  "authors": [
+    {
+      "name": "Mahdi Sedighi",
+      "homepage": "https://parssafe.com/"
+    }
+  ],
+  "tags": [
+    "OneCloud",
+    "OneProvider"
+  ]
+}
